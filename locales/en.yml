@@ -109,6 +109,10 @@ tools:
     title: Camera recorder
     description: Take a picture or record a video from your webcam or camera.
 
+  ocr:
+    title: OCR - Image to Text
+    description: Extract text from images using optical character recognition. Upload an image and draw a region to extract text.
+
   keycode-info:
     title: Keycode info
     description: Find the javascript keycode, code, location and modifiers of any pressed key.

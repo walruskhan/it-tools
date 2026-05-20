@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep -l \"toast\\\\|notification\")",
+      "Bash(xargs grep -l \"useMessage\\\\|useNotification\")",
+      "Bash(xargs grep -l \"^<script.*c-card\")",
+      "Bash(Get-ChildItem \"c:\\\\Users\\\\gregj\\\\code\\\\it-tools\\\\src\\\\tools\\\\ocr\\\\\" -ErrorAction SilentlyContinue | Select-Object FullName, PSIsContainer)"
+    ]
+  }
+}
